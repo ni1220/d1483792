@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>五子棋 – Gomoku</title>
+  <meta name="description" content="一個簡潔好玩的雙人五子棋遊戲，可在手機或電腦上直接遊玩。">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>五子棋</h1>
+      <p class="subtitle">Gomoku</p>
+    </header>
+
+    <section class="info-bar">
+      <div class="how-to-play">
+        <details>
+          <summary>📖 遊戲規則</summary>
+          <ul>
+            <li>黑子先行，雙方輪流落子。</li>
+            <li>任一方在橫、直、斜方向連成五子即獲勝。</li>
+            <li>點擊棋盤交叉點放置棋子。</li>
+          </ul>
+        </details>
+      </div>
+    </section>
+
+    <section class="status-bar" id="statusBar">
+      <div class="turn-indicator">
+        <span class="stone-icon black-icon" id="turnIcon"></span>
+        <span id="statusText">黑子的回合</span>
+      </div>
+    </section>
+
+    <div class="board-wrapper">
+      <div class="board" id="board"></div>
+    </div>
+
+    <div class="controls">
+      <button class="btn-restart" id="btnRestart">🔄 重新開始</button>
+    </div>
+
+    <footer>
+      <p>雙人對弈 · 無需下載 · 開始遊戲吧！</p>
+    </footer>
+  </div>
+
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="modal">
+      <div class="modal-icon" id="modalIcon"></div>
+      <h2 id="modalTitle">遊戲結束</h2>
+      <p id="modalMessage">恭喜獲勝！</p>
+      <button class="btn-restart" id="btnModalRestart">🔄 再來一局</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
